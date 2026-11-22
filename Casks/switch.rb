@@ -1,6 +1,6 @@
 cask "switch" do
-  version "0.3.24"
-  sha256 "e7e3ce0d81f6bf30f00e9c73470acad7601fef8546d741f637332fd93b166791"
+  version "1.0.0"
+  sha256 "08443e2d049b53d6818be74ebe36afb63e35e81d86eefc1fa4907575db3d7391"
 
   url "https://github.com/Sanyam-G/switch/releases/download/v#{version}/Switch-#{version}.dmg"
   name "Switch"
