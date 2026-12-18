@@ -16,6 +16,8 @@ cask "switch" do
 
   app "Switch.app"
 
+  uninstall quit: "com.sanyamgarg.switch"
+
   zap trash: [
     "~/Library/Application Scripts/com.sanyamgarg.switch",
     "~/Library/Caches/com.sanyamgarg.switch",
