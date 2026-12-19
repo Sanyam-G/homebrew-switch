@@ -1,6 +1,6 @@
 cask "switch" do
-  version "1.0.1"
-  sha256 "d3a16ce8304656d7df44b562c641eee8657bb42377937f0d5c5054b0924a17d9"
+  version "1.1.0"
+  sha256 "99cc6c2a823df6ed859bb6553aa4e6ca9ff718d407c696ff700be624d5a1c67a"
 
   url "https://github.com/Sanyam-G/switch/releases/download/v#{version}/Switch-#{version}.dmg"
   name "Switch"
@@ -15,6 +15,8 @@ cask "switch" do
   depends_on macos: :sonoma
 
   app "Switch.app"
+
+  uninstall quit: "com.sanyamgarg.switch"
 
   zap trash: [
     "~/Library/Application Scripts/com.sanyamgarg.switch",
